@@ -205,3 +205,44 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+
+# Umgebungsvariablen
+.env
+ 
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+ 
+# VS Code
+.vscode/
+ 
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Bilder
+*.png
+
+# Word-Dokumente
+*.docx
+
+# .gitignore
+
+.gitignore
+
+# TMP Files
+*.tmp
+
+# .env file
+.env 
+
+# ngrok configuration file
+ngrok.yml
+
+
+# Temp files
+*.tmp
